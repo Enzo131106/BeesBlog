@@ -1,14 +1,113 @@
 <!DOCTYPE html>
-<html lang="fr-FR">
-
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BeesBlog</title>
-    <meta name="description"
-        content="Blog qui parle d'abeilles, de leur rôle dans l'écosystème et de la production de miel. Découvrez des articles informatifs, des conseils pour les apiculteurs et des actualités sur la protection des abeilles.">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BeesBlog — Au rythme de la ruche</title>
+  <meta name="description" content="Un carnet illustré pour suivre les abeilles de la fleur à la ruche et leur faire une place au jardin.">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <header class="site-header">
+    <div class="nav">
+      <a class="brand" href="index.html">Bees<span>Blog</span></a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a class="active" href="index.html" aria-current="page">Accueil</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Carnet naturaliste</p>
+          <h1 class="hero-title">Au rythme<br><span class="italic">de la ruche.</span></h1>
+          <p class="hero-lead">Un carnet illustré pour suivre les abeilles de la fleur à la ruche et leur faire une place au jardin.</p>
+          <div class="hero-actions">
+            <a class="btn" href="blog.html">Parcourir le blog <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="a-propos.html">Découvrir le projet</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <p class="hero-script" aria-hidden="true">Les abeilles</p>
+          <div class="hero-image-wrap">
+            <img src="assets/hero.png" alt="Abeille butinant une fleur jaune, en gros plan dans une ambiance naturelle." width="1440" height="1024">
+          </div>
+          <div class="hero-note">
+            <span class="note-label">À observer</span>
+            <p>De la fleur à la ruche, tout un monde en mouvement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-warm" aria-labelledby="carnet-title">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Le carnet</p>
+            <h2 class="section-title" id="carnet-title">À lire dans le carnet</h2>
+          </div>
+          <a class="text-link" href="blog.html">Tous les articles <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="cards">
+          <a class="card" href="article-pollen.html">
+            <div class="card-image">
+              <img src="assets/hero.png" alt="Abeille sur une fleur, illustrant le voyage du pollen.">
+            </div>
+            <div class="card-body">
+              <p class="card-tag">Pollinisation</p>
+              <h3 class="card-title">Le voyage du pollen</h3>
+              <p class="card-text">Suivez un grain de pollen d’une fleur à l’autre.</p>
+              <span class="card-more">Lire l’article →</span>
+            </div>
+          </a>
+
+          <a class="card" href="article-miel.html">
+            <div class="card-image">
+              <img src="assets/hero.png" alt="Abeille au travail, illustrant la fabrication du miel.">
+            </div>
+            <div class="card-body">
+              <p class="card-tag">Dans la ruche</p>
+              <h3 class="card-title">Du nectar au miel</h3>
+              <p class="card-text">Ce qui se passe entre la fleur et l’alvéole.</p>
+              <span class="card-more">Lire l’article →</span>
+            </div>
+          </a>
+
+          <a class="card" href="article-jardin.html">
+            <div class="card-image contain">
+              <img src="assets/illustration.png" alt="Illustration d’une abeille butinant des fleurs.">
+            </div>
+            <div class="card-body">
+              <p class="card-tag">Au jardin</p>
+              <h3 class="card-title">Un jardin à butiner</h3>
+              <p class="card-text">Trois gestes pour accueillir les pollinisateurs.</p>
+              <span class="card-more">Lire l’article →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">Bees<span>Blog</span></a>
+        <p>Un projet du Groupe 6</p>
+      </div>
+      <div class="footer-links">
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
