@@ -14,7 +14,7 @@ Télécharge et décompresse le dépôt, puis ouvre `index.html` dans ton naviga
 
 ## Équipe
 
-Enzo Camilo, Nicolas Boulloud, Antony Ducoffre et *[pseudo du quatrième membre à compléter]*.
+Enzo Camilo, Nicolas Boulloud, Antony Ducoffre et Baban.fla.
 
 ## Droits
 
