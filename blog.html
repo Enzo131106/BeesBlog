@@ -6,15 +6,16 @@
   <title>Le blog — BeesBlog</title>
   <meta name="description" content="Pollinisation, miel et gestes au jardin. Choisissez une histoire et suivez le fil de vos observations.">
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/bee-logo.svg">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..600&amp;family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
-    <div class="nav">
-      <a class="brand" href="index.html">Bees<span>Blog</span></a>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/illustration.png" alt="" width="42" height="42">
+        BeesBlog
+      </a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="a-propos.html">À propos</a>
@@ -24,62 +25,44 @@
     </div>
   </header>
 
-  <main id="contenu" tabindex="-1">
-    <section class="page-hero">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Fil d’Ariane">
-          <a href="index.html">Accueil</a> <span aria-hidden="true">/</span>
-          <span aria-current="page">Blog</span>
-        </nav>
-        <p class="eyebrow">Le carnet</p>
-        <h1 class="page-title">Le blog</h1>
-        <p class="page-lead">Pollinisation, miel et gestes au jardin. Choisissez une histoire et suivez le fil de vos observations.</p>
-      </div>
-    </section>
+  <main class="container blog" id="contenu" tabindex="-1">
+    <header class="intro">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <a href="index.html">Accueil</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Blog</span>
+      </nav>
+      <h1>Le blog</h1>
+      <p class="lead">Pollinisation, miel et gestes au jardin. Choisissez une histoire et suivez le fil de vos observations.</p>
+    </header>
 
-    <section class="container section cards" aria-label="Articles">
+    <section class="cards" aria-label="Articles">
       <a class="card" href="article-pollen.html">
-        <div class="card-image">
-          <img src="assets/hero.png" alt="" width="1440" height="1024" loading="lazy">
-        </div>
-        <div class="card-body">
-          <p class="card-tag">Pollinisation</p>
-          <h2 class="card-title">Le voyage du pollen</h2>
-          <p class="card-text">Suivez un grain de pollen d’une fleur à l’autre.</p>
-          <span class="card-more" aria-hidden="true">Lire l’article →</span>
-        </div>
+        <div class="plate pollen" aria-hidden="true"></div>
+        <p class="eyebrow">Pollinisation</p>
+        <h2>Le voyage du pollen</h2>
+        <p>Suivez un grain de pollen d’une fleur à l’autre.</p>
       </a>
 
       <a class="card" href="article-miel.html">
-        <div class="card-image">
-          <img src="assets/hero.png" alt="" width="1440" height="1024" loading="lazy">
-        </div>
-        <div class="card-body">
-          <p class="card-tag">Dans la ruche</p>
-          <h2 class="card-title">Du nectar au miel</h2>
-          <p class="card-text">Ce qui se passe entre la fleur et l’alvéole.</p>
-          <span class="card-more" aria-hidden="true">Lire l’article →</span>
-        </div>
+        <div class="plate miel" aria-hidden="true"></div>
+        <p class="eyebrow">Dans la ruche</p>
+        <h2>Du nectar au miel</h2>
+        <p>Ce qui se passe entre la fleur et l’alvéole.</p>
       </a>
 
       <a class="card" href="article-jardin.html">
-        <div class="card-image contain">
-          <img src="assets/illustration.png" alt="" width="500" height="500" loading="lazy">
-        </div>
-        <div class="card-body">
-          <p class="card-tag">Au jardin</p>
-          <h2 class="card-title">Un jardin à butiner</h2>
-          <p class="card-text">Trois gestes pour accueillir les pollinisateurs.</p>
-          <span class="card-more" aria-hidden="true">Lire l’article →</span>
-        </div>
+        <div class="plate jardin" aria-hidden="true"></div>
+        <p class="eyebrow">Au jardin</p>
+        <h2>Un jardin à butiner</h2>
+        <p>Trois gestes pour accueillir les pollinisateurs.</p>
       </a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="container footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="index.html">Bees<span>Blog</span></a>
+        <a class="brand" href="index.html">BeesBlog</a>
         <p>Un projet du Groupe 6</p>
       </div>
       <div class="footer-links">

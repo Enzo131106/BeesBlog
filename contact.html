@@ -6,15 +6,16 @@
   <title>Contact — BeesBlog</title>
   <meta name="description" content="Écrire à l’équipe du carnet BeesBlog : questions, observations ou corrections.">
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/bee-logo.svg">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..600&amp;family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
-    <div class="nav">
-      <a class="brand" href="index.html">Bees<span>Blog</span></a>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <img src="assets/illustration.png" alt="" width="42" height="42">
+        BeesBlog
+      </a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="a-propos.html">À propos</a>
@@ -24,48 +25,37 @@
     </div>
   </header>
 
-  <main id="contenu" tabindex="-1">
-    <section class="page-hero">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Fil d’Ariane">
-          <a href="index.html">Accueil</a> <span aria-hidden="true">/</span>
-          <span aria-current="page">Contact</span>
-        </nav>
-        <p class="eyebrow">Échanger</p>
-        <h1 class="page-title small">Écrire au carnet</h1>
-        <p class="page-lead">Une question sur un article, une observation à partager ou une correction à proposer ? Écrivez à l’équipe du carnet.</p>
-      </div>
-    </section>
+  <main class="container contact" id="contenu" tabindex="-1">
+    <header class="intro">
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <a href="index.html">Accueil</a> <span aria-hidden="true">/</span>
+        <span aria-current="page">Contact</span>
+      </nav>
+      <h1>Écrire au carnet</h1>
+      <p class="lead">Une question sur un article, une observation à partager ou une correction à proposer ? Écrivez à l’équipe du carnet.</p>
+    </header>
 
-    <div class="container content split-layout">
+    <div class="columns">
       <div class="prose">
         <h2>Contacter l’équipe</h2>
-        <p>Les échanges avec l’équipe se font dans les <a href="https://github.com/Enzo131106/BeesBlog/issues">tickets publics du projet</a>. Un compte GitHub est nécessaire pour y publier un message.</p>
-        <p>Vous pouvez aussi nous écrire pour signaler une information à corriger, proposer une idée d’article ou partager une observation faite au jardin.</p>
-
-        <div class="note-box">
-          <p><strong>Note :</strong> ce site est un projet pédagogique. Les coordonnées ci-contre sont indiquées à titre de démonstration.</p>
-        </div>
+        <p>Les échanges avec l’équipe se font dans les tickets publics du projet. Un compte GitHub est nécessaire pour y publier un message.</p>
+        <a class="button" href="https://github.com/Enzo131106/BeesBlog/issues/new">Ouvrir un ticket <span aria-hidden="true">↗</span></a>
       </div>
 
-      <aside class="contact-card" aria-label="Coordonnées">
+      <aside>
         <h2>Coordonnées de démonstration</h2>
-
-        <span class="label">Adresse e-mail</span>
-        <p>redaction@beesblog.example</p>
-
-        <span class="label">Adresse postale</span>
-        <p>12, allée des Alvéoles<br>00000 Ville-Exemple</p>
-
-        <p class="disclaimer">Adresse et boîte mail fictives.</p>
+        <p>redaction@beesblog.example<br>
+          12, allée des Alvéoles<br>
+          00000 Ville-Exemple<br>
+          Adresse et boîte mail fictives.</p>
       </aside>
     </div>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="container footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="index.html">Bees<span>Blog</span></a>
+        <a class="brand" href="index.html">BeesBlog</a>
         <p>Un projet du Groupe 6</p>
       </div>
       <div class="footer-links">
