@@ -62,6 +62,14 @@ h1, h2, h3, p, figure {
   margin: 0;
 }
 
+h1, h2, h3, .card p, .intro .lead {
+  text-wrap: balance;
+}
+
+p, figcaption {
+  text-wrap: pretty;
+}
+
 h1, h2, h3, .brand {
   color: var(--ink);
   font-family: "Fraunces", Georgia, serif;
@@ -160,7 +168,7 @@ a:focus-visible {
   border-color: var(--accent);
 }
 
-.nav-links a:hover, .card:hover :is(h2, h3) {
+.nav-links a:hover, .card:is(:hover, :focus-visible) :is(h2, h3) {
   color: var(--accent);
 }
 
@@ -295,35 +303,129 @@ a:focus-visible {
 }
 
 .plate {
+  position: relative;
+  overflow: hidden;
   aspect-ratio: 410 / 188;
   background-repeat: no-repeat;
 }
 
 .pollen {
+  --image: url("assets/illustration.png");
   background-color: #f3debc;
-  background-image: url("assets/illustration.png"), url("assets/disque-de-papier.svg");
-  background-position: 54.113% 66.667%, 54% 46.429%;
-  background-size: 43.659% auto, 39.024% auto;
+  background-image: url("assets/disque-de-papier.svg");
+  background-position: 54% 46.429%;
+  background-size: 39.024% auto;
+}
+
+.pollen::before, .miel::before {
+  content: "";
+  position: absolute;
+  background: var(--image) center / contain no-repeat;
+}
+
+.pollen::before {
+  left: 30.488%;
+  top: 3.19%;
+  width: 43.659%;
+  aspect-ratio: 1;
 }
 
 .miel {
-  --cell: url("assets/photo-b.png");
+  --image: url("assets/photo-b.png");
   background-color: #f7d999;
-  background-image: var(--cell), var(--cell), var(--cell), var(--cell);
-  background-position: 31% 63%, 58.667% 9.905%, 58.667% 112.854%, 78.419% 48.726%;
-  background-size: 26.829% auto, 26.829% auto, 26.829% auto, 19.756% auto;
+  background-image: var(--image), var(--image), var(--image);
+  background-position: 31% 63%, 58.667% 9.905%, 58.667% 112.854%;
+  background-size: 26.829% auto;
+}
+
+.miel::before {
+  left: 62.927%;
+  top: 30.32%;
+  width: 19.756%;
+  aspect-ratio: 81 / 71;
 }
 
 .jardin {
-  background-color: #dce8d5;
-  background-image:
-    url("assets/flowers/right-daisy.svg"),
-    url("assets/flowers/upper-daisy.svg"),
-    url("assets/flowers/left-daisy.svg"),
-    url("assets/flowers/leaves.svg"),
-    url("assets/flowers/stems.svg");
-  background-position: 69.736% 44.421%, 59.444% 16.822%, 43.957% 21.659%, 44.552% 62.256%, 51.102% 59.963%;
-  background-size: 14.11% auto, 16.061% auto, 15.341% auto, 35.085% auto, 33.585% auto;
+  container-type: inline-size;
+  background: #dce8d5;
+  --green: #526d47;
+  --outline: #493725;
+}
+
+.stem {
+  position: absolute;
+  bottom: 14%;
+  left: 42%;
+  width: 0.9cqw;
+  height: 66%;
+  border: 0.22cqw solid var(--outline);
+  border-radius: 1cqw;
+  background: var(--green);
+  transform-origin: bottom;
+  rotate: 17deg;
+}
+
+.stem:first-child {
+  left: 40%;
+  height: 55%;
+  rotate: -13deg;
+}
+
+.stem:last-child {
+  left: 44%;
+  height: 59%;
+  rotate: 47deg;
+}
+
+.stem::before, .stem:first-child::after {
+  content: "";
+  position: absolute;
+  width: 11cqw;
+  height: 3.5cqw;
+  border: 0.25cqw solid var(--outline);
+  background: linear-gradient(17deg, var(--green) 49%, #394d33 50% 53%, #819260 54%);
+  border-radius: 100% 0;
+  transform-origin: bottom left;
+  bottom: 32%;
+  rotate: -25deg;
+}
+
+.stem:first-child::after {
+  bottom: 24%;
+  scale: -1 1;
+  rotate: 32deg;
+}
+
+.stem:first-child::before {
+  width: 9cqw;
+  rotate: -35deg;
+}
+
+.stem:last-child::before {
+  rotate: -43deg;
+}
+
+.bloom {
+  position: absolute;
+  width: 16cqw;
+  aspect-ratio: 1;
+  left: 50%;
+  translate: -50% -50%;
+}
+
+.bloom::before, .bloom::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  --petal: #fffbef 78%, #eee1bd 87%, var(--outline) 90% 94%, transparent 98%;
+  background:
+    radial-gradient(circle, #f8b32e 0 16%, #a9641a 17% 21%, var(--outline) 22% 23%, transparent 24%),
+    radial-gradient(ellipse 12% 50%, var(--petal)),
+    radial-gradient(ellipse 50% 12%, var(--petal));
+}
+
+.bloom::after {
+  rotate: 45deg;
 }
 
 .intro {
@@ -424,6 +526,22 @@ a:focus-visible {
 
 figcaption {
   margin-top: 12px;
+}
+
+figcaption a, .prose p a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+figcaption a:hover, .prose p a:hover {
+  color: var(--ink);
+}
+
+figcaption a {
+  display: block;
+  width: fit-content;
+  margin-top: 6px;
 }
 
 .back-row {
@@ -650,4 +768,74 @@ figcaption {
   .footer-brand {
     gap: 4px;
   }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes arrive {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+
+  @keyframes flight {
+    30% { transform: translate(5%, -7%) rotate(9deg); }
+    65% { transform: translate(-3%, 2%) rotate(-5deg); }
+  }
+
+  @keyframes breeze {
+    35% { transform: rotate(6deg); }
+    70% { transform: rotate(-2deg); }
+  }
+
+  @keyframes honeycomb {
+    40% { transform: translateX(14%) rotate(12deg); }
+    75% { transform: translateX(-3%) rotate(-3deg); }
+  }
+
+  .intro h1, .hero em, .card {
+    animation: arrive 380ms ease-out backwards;
+  }
+
+  .card:nth-child(2) { animation-delay: 65ms; }
+  .card:nth-child(3) { animation-delay: 130ms; }
+
+  .nav-links a, .button, .card :is(h2, h3) {
+    transition: color 180ms, border-color 180ms, background-color 180ms;
+  }
+
+  .nav-links a:is(:hover, :focus-visible) {
+    border-color: var(--accent);
+  }
+
+  .button span, .text-link span {
+    transition: transform 200ms ease-out;
+  }
+
+  :is(.button, .text-link):is(:hover, :focus-visible) span {
+    transform: translateX(4px);
+  }
+
+  .back-row .text-link:is(:hover, :focus-visible) span {
+    transform: translateX(-4px);
+  }
+
+  .brand:is(:hover, :focus-visible) img,
+  .card:is(:hover, :focus-visible) .pollen::before,
+  figure .pollen::before {
+    animation: flight 750ms ease-in-out;
+  }
+
+  .card:is(:hover, :focus-visible) .miel::before,
+  figure .miel::before {
+    animation: honeycomb 680ms ease-in-out;
+  }
+
+  .card:is(:hover, :focus-visible) .stem,
+  :is(figure, aside) .stem {
+    animation: breeze 1s ease-in-out var(--delay, 0ms);
+  }
+
+  .stem:nth-child(2) { --delay: 70ms; }
+  .stem:last-child { --delay: 140ms; }
 }
