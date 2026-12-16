@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BeesBlog — Au rythme de la ruche</title>
-  <meta name="description" content="Que rapporte une abeille à la ruche ? Où trouve-t-elle le nectar ? BeesBlog explique ce qu’on peut observer sur une fleur, au jardin ou sur un balcon.">
+  <meta name="description" content="BeesBlog, le blog du Groupe 6 sur les abeilles, la pollinisation et la vie dans la ruche.">
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/bee-logo.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -28,46 +28,27 @@
   <main class="container" id="contenu" tabindex="-1">
     <section class="hero" aria-labelledby="titre">
       <div>
-        <p class="eyebrow">Carnet naturaliste</p>
         <h1 id="titre">Au rythme <em>de la ruche.</em></h1>
-        <p class="lead">Une abeille peut rentrer à la ruche les pattes vides et le jabot plein. C’est là qu’elle transporte le nectar.</p>
         <a class="button" href="blog.html">Parcourir le blog <span aria-hidden="true">→</span></a>
       </div>
       <img src="assets/hero.png" alt="Les abeilles, couverture illustrée de cinq abeilles sur un rayon de miel." width="1440" height="1024" fetchpriority="high">
     </section>
 
-    <section aria-labelledby="carnet">
-      <div class="section-header">
-        <h2 id="carnet">À lire dans le carnet</h2>
-        <a class="text-link" href="blog.html">Tous les articles <span aria-hidden="true">→</span></a>
-      </div>
+    <section class="cards" aria-label="Articles">
+      <a class="card" href="article-pollen.html">
+        <div class="plate pollen" aria-hidden="true"></div>
+        <h2>Le voyage du pollen</h2>
+      </a>
 
-      <div class="cards">
-        <a class="card" href="article-pollen.html">
-          <div class="plate pollen" aria-hidden="true"></div>
-          <p class="eyebrow">Pollinisation</p>
-          <h3>Le voyage du pollen</h3>
-          <p>Que porte l’abeille sur ses pattes arrière ?</p>
-        </a>
+      <a class="card" href="article-miel.html">
+        <div class="plate miel" aria-hidden="true"></div>
+        <h2>Du nectar au miel</h2>
+      </a>
 
-        <a class="card" href="article-miel.html">
-          <div class="plate miel" aria-hidden="true"></div>
-          <p class="eyebrow">Dans la ruche</p>
-          <h3>Du nectar au miel</h3>
-          <p>Pourquoi les abeilles ventilent-elles la ruche ?</p>
-        </a>
-
-        <a class="card" href="article-jardin.html">
-          <div class="plate jardin" aria-hidden="true">
-            <span class="stem"><span class="bloom"></span></span>
-            <span class="stem"><span class="bloom"></span></span>
-            <span class="stem"><span class="bloom"></span></span>
-          </div>
-          <p class="eyebrow">Au jardin</p>
-          <h3>Un jardin à butiner</h3>
-          <p>Que laisser fleurir avant de tondre ?</p>
-        </a>
-      </div>
+      <a class="card" href="article-jardin.html">
+        <div class="plate jardin" aria-hidden="true"></div>
+        <h2>Un jardin à butiner</h2>
+      </a>
     </section>
   </main>
 
