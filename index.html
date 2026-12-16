@@ -5,14 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BeesBlog — Au rythme de la ruche</title>
   <meta name="description" content="Un carnet illustré pour suivre les abeilles de la fleur à la ruche et leur faire une place au jardin.">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/bee-logo.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..600&amp;family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Just+Me+Again+Down+Here&amp;display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header class="site-header">
     <div class="nav">
       <a class="brand" href="index.html">Bees<span>Blog</span></a>
       <nav class="nav-links" aria-label="Navigation principale">
-        <a class="active" href="index.html" aria-current="page">Accueil</a>
+        <a href="index.html" aria-current="page">Accueil</a>
         <a href="a-propos.html">À propos</a>
         <a href="blog.html">Blog</a>
         <a href="contact.html">Contact</a>
@@ -20,10 +24,10 @@
     </div>
   </header>
 
-  <main>
+  <main id="contenu" tabindex="-1">
     <section class="hero" aria-label="Introduction">
       <div class="hero-grid">
-        <div class="hero-content">
+        <div>
           <p class="eyebrow">Carnet naturaliste</p>
           <h1 class="hero-title">Au rythme<br><span class="italic">de la ruche.</span></h1>
           <p class="hero-lead">Un carnet illustré pour suivre les abeilles de la fleur à la ruche et leur faire une place au jardin.</p>
@@ -36,7 +40,7 @@
         <div class="hero-visual">
           <p class="hero-script" aria-hidden="true">Les abeilles</p>
           <div class="hero-image-wrap">
-            <img src="assets/hero.png" alt="Abeille butinant une fleur jaune, en gros plan dans une ambiance naturelle." width="1440" height="1024">
+            <img src="assets/hero.png" alt="Alvéoles jaunes et orangées d’un rayon de miel." width="1440" height="1024" fetchpriority="high">
           </div>
           <div class="hero-note">
             <span class="note-label">À observer</span>
@@ -59,37 +63,37 @@
         <div class="cards">
           <a class="card" href="article-pollen.html">
             <div class="card-image">
-              <img src="assets/hero.png" alt="Abeille sur une fleur, illustrant le voyage du pollen.">
+              <img src="assets/hero.png" alt="" width="1440" height="1024" loading="lazy">
             </div>
             <div class="card-body">
               <p class="card-tag">Pollinisation</p>
               <h3 class="card-title">Le voyage du pollen</h3>
               <p class="card-text">Suivez un grain de pollen d’une fleur à l’autre.</p>
-              <span class="card-more">Lire l’article →</span>
+              <span class="card-more" aria-hidden="true">Lire l’article →</span>
             </div>
           </a>
 
           <a class="card" href="article-miel.html">
             <div class="card-image">
-              <img src="assets/hero.png" alt="Abeille au travail, illustrant la fabrication du miel.">
+              <img src="assets/hero.png" alt="" width="1440" height="1024" loading="lazy">
             </div>
             <div class="card-body">
               <p class="card-tag">Dans la ruche</p>
               <h3 class="card-title">Du nectar au miel</h3>
               <p class="card-text">Ce qui se passe entre la fleur et l’alvéole.</p>
-              <span class="card-more">Lire l’article →</span>
+              <span class="card-more" aria-hidden="true">Lire l’article →</span>
             </div>
           </a>
 
           <a class="card" href="article-jardin.html">
             <div class="card-image contain">
-              <img src="assets/illustration.png" alt="Illustration d’une abeille butinant des fleurs.">
+              <img src="assets/illustration.png" alt="" width="500" height="500" loading="lazy">
             </div>
             <div class="card-body">
               <p class="card-tag">Au jardin</p>
               <h3 class="card-title">Un jardin à butiner</h3>
               <p class="card-text">Trois gestes pour accueillir les pollinisateurs.</p>
-              <span class="card-more">Lire l’article →</span>
+              <span class="card-more" aria-hidden="true">Lire l’article →</span>
             </div>
           </a>
         </div>
